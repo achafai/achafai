@@ -10,7 +10,7 @@
 
 > 42 student
 C, Python
-area of interest: Data science, back-end
+area of interest: Backend or systems engineer
 
 **Learning next**
 
